@@ -18,7 +18,7 @@ All of the Frontend Routes that this website will have
 ## [MVP Feature List](https://github.com/MCE-Design//wiki/MVP-List)
 List of features needed for the minimum viable product, MVP as well as bonus features
 
-## [User Stories and Acceptance Criteria](https://github.com/MCE-Design//wiki/User-Stories)
+## [User Stories and Acceptance Criteria](https://github.com/MCE-Design/solo_project2/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
 
