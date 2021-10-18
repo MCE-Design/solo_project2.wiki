@@ -1,7 +1,7 @@
 # Welcome to the wiki!
 This project is based off of [].
 
-InstagramClone, a [Instagram](https://www.instagram.com/) clone, is a website that allows people to share their photo feeds and get recommendations on other photo feeds that they may like based on who they are following. They are also able to share their thoughts through comments.
+This project is a clone of [Instagram](https://www./), which is a website that allows people to .
 
 ## [API Documentation](https://github.com/MCE-Design//wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
