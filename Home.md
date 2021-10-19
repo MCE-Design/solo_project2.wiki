@@ -4,7 +4,7 @@ This project is a clone of [Yelp](https://www.yelp.com/), which is a website tha
 ## [API Documentation](https://github.com/MCE-Design/solo_project2/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Database Schema Image](https://https://github.com/MCE-Design/solo_project2/wiki/Database-Schema-Image)
+## [Database Schema Image](https://github.com/MCE-Design/solo_project2/wiki/Database-Schema-Image)
 The PostgresQL database
 
 ## [User Stories and Acceptance Criteria](https://github.com/MCE-Design/solo_project2/wiki/User-Stories)
