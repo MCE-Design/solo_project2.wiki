@@ -1,1 +1,1 @@
-![Schema Image](https://github.com/MCE-Design/solo_project2/blob/main/Wiki%20Stuff/Business%20Page.png/Yap.png)
+![Schema Image](https://github.com/MCE-Design/solo_project2/blob/main/Wiki%20Stuff/Yap.png)
