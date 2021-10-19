@@ -41,14 +41,19 @@
     * I want to be able to see location
     * So that I can make a decision about the business and find it
 
-### Map (may or may not depending on difficulty of API)
-## Business Page
+## Map (may or may not depending on difficulty of API)
+### On Business Page
   * As a user of ****any**** type I want to be able to see a map of the business location
     * So that I can find my way there
   * As a user of ****any**** type I want to be able to see a map of business location
     * So that I can find my way there
-  
-### Review and Ratings
+### On Search Results
+  * As a user of ****any**** type I want to be able to see a map with the results
+    * So that I can see where each result is located
+  * As a user of ****any**** type I want to be able to see a map with the results
+    * So that I can see where each result is located
+
+## Review and Ratings
   * As a user of ****any**** type I want to be able to see reviews and ratings
     * So that I can make a decision about the business
   * As a logged in user I want to be able to both see, create, and edit reviews and ratings.
