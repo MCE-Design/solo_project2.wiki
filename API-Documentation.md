@@ -1,9 +1,9 @@
-#Business Page
-##Read
+# Business Page
+## Read
 `GET /business/:id`
 
-#Review
-##Create
-##Read
-##Update
-##Delete
+# Review
+## Create
+## Read
+## Update
+## Delete
