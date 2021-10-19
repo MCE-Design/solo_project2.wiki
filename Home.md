@@ -1,5 +1,5 @@
 # Welcome to the wiki!
-This project is based off of [Yelp].
+This project is based off of [Yelp](https://www.yelp.com/).
 
 This project is a clone of [Yelp](https://www.yelp.com/), which is a website that allows people to find and review businesses.
 
