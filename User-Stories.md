@@ -40,7 +40,7 @@
     * I want to be able to see hours
     * I want to be able to see location
     * So that I can make a decision about the business and find it
-### Map
+### Map (may or may not depending on difficulty of API)
   * As a user of ****any**** type I want to be able to see a map of the business location
     * So that I can find my way there
 ### Review and Ratings
