@@ -3,8 +3,7 @@ This project is based off of [Yelp](https://www.yelp.com/).
 
 This project is a clone of [Yelp](https://www.yelp.com/), which is a website that allows people to find and review businesses.
 
-## [API Documentation](https://github.com/MCE-Design/
-solo_project2/wiki/API-Documentation)
+## [API Documentation](https://github.com/MCE-Design/solo_project2/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
 ## [Database Schema](https://github.com/MCE-Design//wiki/Database-Schema)
