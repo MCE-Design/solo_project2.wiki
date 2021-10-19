@@ -52,5 +52,7 @@
 ## Search
 ### Home
   * As a user of ****any**** type I want to be able to search for a business near a particular location
+    * So that I can find a business
 ### Other Screens
   * As a user of ****any**** type I want to be able to search for a business near a particular location from the nav bar
+    * So that I can find a business
