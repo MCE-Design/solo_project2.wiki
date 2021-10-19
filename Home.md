@@ -10,4 +10,5 @@ The PostgresQL database
 ## [User Stories and Acceptance Criteria](https://github.com/MCE-Design/solo_project2/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-
+## [Wireframes](https://github.com/MCE-Design/solo_project2/wiki/Wireframes)
+A list of the basic wireframes for the site
