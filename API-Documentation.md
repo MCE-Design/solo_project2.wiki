@@ -14,6 +14,16 @@
 ## Read all reviews for a business
 `GET /business/:id/review`
 
+# Photos
+## Read all photos for a business
+`GET /business/:id/photos`
+## Post a photo for a business
+`POST /business/:id/photos`
+## Edit photo caption
+`PUT /photos/:id`
+## Delete a photo
+`DELETE /photos/:id`
+
 # Review
 ## Create a review
 `POST /review/:id`
