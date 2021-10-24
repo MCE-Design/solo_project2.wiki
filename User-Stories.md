@@ -36,7 +36,7 @@
 		
 ## Business Page
 ### Basic Information
-  * As a user of ****any **** type I want to be able to see information about this business
+  * As a user of ****any**** type I want to be able to see information about this business
     * I want to be able to see hours
     * I want to be able to see location
     * So that I can make a decision about the business and find it
